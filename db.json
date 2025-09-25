@@ -1,0 +1,23 @@
+{
+  "users": [
+    {
+      "id": 1758778773910,
+      "fullName": "Ravinder",
+      "email": "Ravinder@gmail.com",
+      "password": "Ravinder",
+      "phoneNumber": "8901165787",
+      "gender": "male",
+      "terms": true
+    },
+    {
+      "fullName": "Sachin ",
+      "email": "sachin@gmail.com",
+      "password": "Sachin1",
+      "phoneNumber": "9056290562",
+      "gender": "female",
+      "terms": true,
+      "id": "1758780977000",
+      "profileImage": null
+    }
+  ]
+}
